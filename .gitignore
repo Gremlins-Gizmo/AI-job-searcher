@@ -1,0 +1,6 @@
+.venvEmploie/
+data/
+outputs/
+src/__pycache__/
+.env
+test_gemini.py

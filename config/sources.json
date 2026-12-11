@@ -1,0 +1,144 @@
+{
+  "manual_offers_path": "data/offres_manuelles.md",
+  "request_timeout_seconds": 15,
+  "sleep_between_sources_seconds": 1.5,
+  "rss_feeds": [
+    {
+      "name": "Exemple RSS Tech",
+      "url": "https://example.com/rss-offres.xml",
+      "enabled": false
+    }
+  ],
+  "greenhouse_boards": [
+    {
+      "company": "Artefact",
+      "board_token": "artefact",
+      "enabled": true
+    },
+    {
+      "company": "Dataiku",
+      "board_token": "dataiku",
+      "enabled": true
+    }
+  ],
+  "ashby_boards": [
+    {
+      "company": "Mistral AI",
+      "board_name": "mistral.ai",
+      "enabled": true
+    }
+  ],
+  "lever_companies": [
+    {
+      "company": "Exemple Entreprise Lever",
+      "site": "nom_entreprise_lever",
+      "enabled": false
+    }
+  ],
+  "filters": {
+    "enabled": true,
+    "allowed_locations": [
+      "paris",
+      "île-de-france",
+      "ile-de-france",
+      "saclay",
+      "massy",
+      "palaiseau",
+      "versailles",
+      "boulogne",
+      "neuilly",
+      "levallois",
+      "courbevoie",
+      "la défense",
+      "la defense",
+      "france"
+    ],
+    "include_keywords": [
+      "ai",
+      "ia",
+      "machine learning",
+      "deep learning",
+      "computer vision",
+      "vision",
+      "ml",
+      "nlp",
+      "llm",
+      "agent",
+      "agentic",
+      "pytorch",
+      "tensorflow",
+      "opencv",
+      "onnx",
+      "edge",
+      "embedded",
+      "embarqué",
+      "robotics",
+      "robotique",
+      "data scientist",
+      "data engineer",
+      "mlops"
+    ],
+ "exclude_title_keywords": [
+      "intern",
+      "internship",
+      "stage",
+      "stagiaire",
+      "alternance",
+      "apprenti",
+      "apprentice",
+      "thèse",
+      "phd",
+      "postdoc",
+      "accounting",
+      "comptable",
+      "finance",
+      "hr",
+      "rh",
+      "talent acquisition",
+      "recruiter",
+      "recruteur",
+      "sales",
+      "business developer",
+      "marketing",
+      "legal",
+      "juriste",
+      "office manager",
+      "agile coach",
+      "data analyst",
+      "communication",
+      "product manager",
+      "product director",
+      "engineering manager",
+      "engineering team lead",
+      "technical program manager",
+      "program manager",
+      "project manager",
+      "vp",
+      "director",
+      "head of",
+      "field cto",
+      "strategist",
+      "operations manager",
+      "success manager",
+      "enablement",
+      "recruiting",
+      "coordinator",
+      "onboarding",
+      "learning",
+      "development",
+      "event manager",
+      "workplace",
+      "people",
+      "tax",
+      "transfer pricing",
+      "risk specialist",
+      "compliance",
+      "procurement",
+      "ip rights",
+      "licensing",
+      "it specialist",
+      "support engineer",
+      "administrator"
+    ]
+  }
+}
